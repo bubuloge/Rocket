@@ -4,7 +4,7 @@
 Overview  
 これは、DiscordのTTS Botです。
 
-# seminar
+# AtCoderList
 テキストチャンネルに入力されたテキストを元に合成音声APIを用いて音声ファイルを生成し、ボイスチャンネルで再生するBotです。読み上げ音声はVOICEROIDの結月ゆかり、弦巻マキ、月読アイ、水奈瀬コウと同じものを利用できます。
 
 ## Demo
